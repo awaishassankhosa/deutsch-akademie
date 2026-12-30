@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b4d">
+  <meta name="description" content="A free, self-study German learning academy from CEFR A1 to B2.">
+  <title>Deutsch Akademie — Learn German A1–B2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Deutsch Akademie home"><span class="brand-mark">Da</span><span>Deutsch<span class="brand-light"> Akademie</span></span></a>
+    <nav class="top-links"><a href="#curriculum">Curriculum</a><a href="#resources">Free resources</a><a href="#about">About</a></nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR GERMAN JOURNEY STARTS HERE</div>
+        <h1>Learn German.<br><em>Open new doors.</em></h1>
+        <p class="hero-text">A structured, self-paced path from your first <strong>Hallo</strong> to confident B2 communication. Learn a little every day.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#curriculum">Explore the curriculum <span>→</span></a>
+          <button class="btn btn-quiet" id="continueBtn">Continue learning ↗</button>
+        </div>
+        <div class="hero-note"><span>✓</span> Free to use · No account required · Progress saved on this device</div>
+      </div>
+      <div class="hero-art" aria-label="German learning illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card card-main"><div class="flag"><i></i><i></i><i></i></div><div class="art-kicker">TODAY'S WORD</div><div class="art-word">die Reise</div><div class="art-translation">journey · trip</div><div class="art-example">„Die Reise beginnt heute.“</div><div class="art-bottom"><span>VOCABULARY</span><span>01 / 10</span></div></div>
+        <div class="floating-note note-top">Guten Morgen! <b>☀</b></div><div class="floating-note note-bottom"><b>✓</b> Kleine Schritte, großer Erfolg.</div>
+        <div class="art-spark spark-a">✳</div><div class="art-spark spark-b">✦</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>4</strong><span>CEFR levels</span></div><div><strong>24</strong><span>guided units</span></div><div><strong>100%</strong><span>self-paced</span></div><div><strong>∞</strong><span>ways to practise</span></div>
+    </section>
+
+    <section class="section" id="curriculum">
+      <div class="section-heading"><div><div class="eyebrow">YOUR ROADMAP</div><h2>Choose your level</h2><p>Build your skills one clear step at a time.</p></div><div class="progress-summary"><span class="progress-label">YOUR OVERALL PROGRESS</span><strong id="overallPercent">0%</strong><div class="progress-track"><span id="overallBar"></span></div></div></div>
+      <div class="level-grid" id="levelGrid"></div>
+    </section>
+
+    <section class="section lesson-section" id="lessons">
+      <div class="section-heading"><div><div class="eyebrow">THE CLASSROOM</div><h2 id="lessonHeading">Start with the basics</h2><p id="lessonSubheading">Select a unit to explore its lessons and practice.</p></div><div class="filter-wrap"><label for="levelFilter">Filter level</label><select id="levelFilter"><option value="all">All levels</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></div></div>
+      <div class="lesson-layout">
+        <div class="lesson-list" id="lessonList"></div>
+        <article class="lesson-detail" id="lessonDetail"><div class="empty-state"><div class="empty-icon">✎</div><h3>Your next lesson is waiting</h3><p>Choose a unit on the left to see its learning goals, examples and practice quiz.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section resources-section" id="resources">
+      <div class="section-heading"><div><div class="eyebrow">LEARN WITH THE EXPERTS</div><h2>Free learning resources</h2><p>We link to trusted providers instead of republishing their copyrighted materials.</p></div></div>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://learngerman.dw.com/" target="_blank" rel="noopener"><div class="resource-icon dw-icon">DW</div><div class="resource-type">VIDEO COURSE · A1–B1</div><h3>DW Learn German</h3><p>Follow Nicos Weg and explore videos, audio, vocabulary and interactive practice.</p><span class="resource-link">Visit Deutsche Welle ↗</span></a>
+        <a class="resource-card" href="https://www.goethe.de/en/spr/ueb.html" target="_blank" rel="noopener"><div class="resource-icon goethe-icon">G</div><div class="resource-type">PRACTICE · A1–C2</div><h3>Goethe-Institut</h3><p>Free exercises, videos, podcasts and activities for different levels and skills.</p><span class="resource-link">Explore Goethe exercises ↗</span></a>
+        <a class="resource-card" href="https://www.goethe.de/prj/dfd/en/home.cfm" target="_blank" rel="noopener"><div class="resource-icon">Ü</div><div class="resource-type">GRAMMAR & VOCABULARY</div><h3>Deutsch für dich</h3><p>Practise grammar, vocabulary, reading and listening with Goethe-Institut exercises.</p><span class="resource-link">Open free exercises ↗</span></a>
+        <a class="resource-card" href="https://www.nachrichtenleicht.de/" target="_blank" rel="noopener"><div class="resource-icon news-icon">N</div><div class="resource-type">EASY NEWS · A2–B1</div><h3>Nachrichtenleicht</h3><p>Read and listen to current affairs in simplified German. A useful bridge to authentic language.</p><span class="resource-link">Read easy news ↗</span></a>
+      </div>
+      <p class="copyright-note"><strong>Respecting creators:</strong> DW and Goethe-Institut names and materials belong to their respective owners. This app links to their official sites; it does not copy, host or claim ownership of their lessons, videos, audio, images or exercises. Check each provider's terms before reusing any material.</p>
+    </section>
+
+    <section class="section routine-section">
+      <div class="routine-card"><div><div class="eyebrow">A SIMPLE DAILY ROUTINE</div><h2>Consistency beats cramming.</h2><p>Try this 30-minute routine. Adjust it to your schedule and repeat it regularly.</p><a href="#lessons" class="text-link">Pick today's lesson →</a></div><div class="routine-steps"><div><b>10 min</b><span>Learn new vocabulary</span></div><div><b>10 min</b><span>Study one grammar point</span></div><div><b>5 min</b><span>Listen and repeat aloud</span></div><div><b>5 min</b><span>Review and test yourself</span></div></div></div>
+    </section>
+
+    <section class="section about-section" id="about"><div class="about-inner"><div class="eyebrow">BUILT FOR INDEPENDENT LEARNERS</div><h2>Your pace. Your progress.</h2><p>Deutsch Akademie is an independent learning companion. Its original explanations and exercises are designed to help you practise, while trusted external resources provide authentic listening and video content.</p><div class="about-pills"><span>CEFR-aligned pathway</span><span>Original practice content</span><span>Local progress saving</span><span>Open-source app</span></div></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">Da</span><span>Deutsch<span class="brand-light"> Akademie</span></span></a><span>Made for curious minds. Viel Erfolg! ✦</span><a href="#about">About this project</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
